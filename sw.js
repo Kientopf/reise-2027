@@ -1,5 +1,5 @@
 /* Service Worker — Privater Reiseplaner (Offline-First PWA) */
-const CACHE_APP = "reise2027-enc-app-v1";
+const CACHE_APP = "reise2027-enc-app-v2";
 const CACHE_TILES = "reise2027-tiles-v2";
 const APP_SHELL = [
   "./",
